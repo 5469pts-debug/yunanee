@@ -13,7 +13,7 @@
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:title" content="락보이스 유난이 | 공식 홈페이지" />
   <meta property="og:description" content="가슴을 울리는 파워풀한 감성 보이스, 가수 유난이 공식 홈페이지 — 방송·지역축제·기업행사·콘서트 섭외 010-9410-3474" />
-  <meta property="og:image" content="https://5469pts-debug.github.io/yunanee/og_card.jpg" />
+  <meta property="og:image" content="https://5469pts-debug.github.io/yunanee/og_card.jpg?v=3" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="락보이스 유난이 공식 홈페이지 — 섭외 문의 010-9410-3474" />
@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="락보이스 유난이 | 공식 홈페이지" />
   <meta name="twitter:description" content="가슴을 울리는 파워풀한 감성 보이스, 가수 유난이 공식 홈페이지 — 방송·지역축제·기업행사·콘서트 섭외 010-9410-3474" />
-  <meta name="twitter:image" content="https://5469pts-debug.github.io/yunanee/og_card.jpg" />
+  <meta name="twitter:image" content="https://5469pts-debug.github.io/yunanee/og_card.jpg?v=3" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -31,7 +31,7 @@
     "jobTitle": "가수",
     "description": "가슴을 울리는 파워풀한 감성 보이스, 가수 유난이 공식 홈페이지",
     "url": "https://5469pts-debug.github.io/yunanee/",
-    "image": "https://5469pts-debug.github.io/yunanee/og_card.jpg",
+    "image": "https://5469pts-debug.github.io/yunanee/og_card.jpg?v=3",
     "telephone": "+82-10-9410-3474"
   }
   </script>
@@ -189,7 +189,7 @@
             <div class="relative overflow-hidden rounded-2xl border border-amber-300/40 bg-[#140e21] p-1.5 shadow-[0_0_36px_rgba(212,175,55,0.18)]">
               <img
                 id="profileImg"
-                src="profile.jpg"
+                src="profile.jpg?v=3"
                 width="800"
                 height="1201"
                 alt="가수 유난이 스튜디오 프로필"
@@ -447,14 +447,14 @@
                   </select>
                 </div>
                 <div>
-                  <label for="eventDate" class="mb-1.5 block text-xs font-semibold text-slate-200">희망 일정</label>
+                  <label for="eventDate" class="mb-1.5 block text-xs font-semibold text-slate-200">희망 일정 <span class="text-rose-300">*</span></label>
                   <input id="eventDate" type="date" required class="w-full rounded-xl border border-white/15 bg-[#120d1d] px-4 py-3 text-sm text-white focus:border-amber-300 focus:outline-none" />
                 </div>
               </div>
 
               <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
-                  <label for="managerName" class="mb-1.5 block text-xs font-semibold text-slate-200">담당자명</label>
+                  <label for="managerName" class="mb-1.5 block text-xs font-semibold text-slate-200">담당자명 <span class="text-rose-300">*</span></label>
                   <input id="managerName" type="text" required placeholder="예: 홍길동 팀장" class="w-full rounded-xl border border-white/15 bg-[#120d1d] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-amber-300 focus:outline-none" />
                 </div>
                 <div>
@@ -463,24 +463,35 @@
                 </div>
               </div>
 
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="orgName" class="mb-1.5 block text-xs font-semibold text-slate-200">단체·기관명</label>
+                  <input id="orgName" type="text" placeholder="예: ○○시 문화재단 / ○○기업" class="w-full rounded-xl border border-white/15 bg-[#120d1d] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-amber-300 focus:outline-none" />
+                </div>
+                <div>
+                  <label for="eventLocation" class="mb-1.5 block text-xs font-semibold text-slate-200">지역·장소</label>
+                  <input id="eventLocation" type="text" placeholder="예: 당진시 / ○○아트홀" class="w-full rounded-xl border border-white/15 bg-[#120d1d] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-amber-300 focus:outline-none" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="eventBudget" class="mb-1.5 block text-xs font-semibold text-slate-200">예산</label>
+                  <input id="eventBudget" type="text" placeholder="예: 미정 / ○○만 원" class="w-full rounded-xl border border-white/15 bg-[#120d1d] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-amber-300 focus:outline-none" />
+                </div>
+              </div>
+
               <div>
                 <label for="requestNotes" class="mb-1.5 block text-xs font-semibold text-slate-200">요청사항</label>
-                <textarea id="requestNotes" rows="3" placeholder="행사 장소, 무대 시간, 음향/밴드 여부 등 요청사항을 적어주세요." class="w-full rounded-xl border border-white/15 bg-[#120d1d] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-amber-300 focus:outline-none"></textarea>
+                <textarea id="requestNotes" rows="3" placeholder="무대 시간, 음향/밴드 여부 등 요청사항을 적어주세요." class="w-full rounded-xl border border-white/15 bg-[#120d1d] px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-amber-300 focus:outline-none"></textarea>
               </div>
 
-              <button type="submit" class="w-full rounded-xl bg-gradient-to-r from-amber-300 via-amber-400 to-rose-300 py-3.5 text-sm font-bold text-slate-950 transition hover:brightness-105">
-                섭외 요청서 요약 생성 및 확인
+              <button id="bookingSubmitBtn" type="submit" class="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-amber-300 via-amber-400 to-rose-300 py-3.5 text-sm font-bold text-slate-950 transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-70">
+                <span id="bookingSubmitLabel">섭외 문의 접수하기</span>
               </button>
-
-              <!-- 요약 출력 영역 -->
-              <div id="summaryBox" class="hidden rounded-xl border border-amber-300/35 bg-black/35 p-4 text-sm">
-                <div class="mb-2 flex items-center justify-between">
-                  <span class="font-semibold text-amber-300">섭외 요청서 요약</span>
-                  <button id="copySummaryBtn" type="button" class="rounded-lg border border-white/20 px-3 py-1 text-xs text-white hover:bg-white/10">요약 복사</button>
-                </div>
-                <pre id="summaryText" class="whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-200"></pre>
-                <p id="summaryFeedback" class="mt-2 text-xs text-emerald-300"></p>
-              </div>
+              <p class="text-center text-[11px] leading-relaxed text-slate-400">
+                접수하신 내용은 담당자 확인 후 기재하신 연락처로 회신드립니다.
+              </p>
             </form>
           </div>
         </div>
@@ -508,9 +519,41 @@
         <button id="closePhotoBtn" type="button" aria-label="사진 닫기" class="shrink-0 rounded-lg border border-white/15 px-3 py-1 text-xs text-slate-200 transition hover:bg-white/10">닫기</button>
       </div>
       <div class="flex items-center justify-center overflow-hidden rounded-2xl border border-white/10 bg-black/30">
-        <img id="lightboxImg" src="profile.jpg" alt="가수 유난이 스튜디오 프로필" class="mx-auto block h-auto max-h-[72vh] w-auto max-w-full" />
+        <img id="lightboxImg" src="profile.jpg?v=3" alt="가수 유난이 스튜디오 프로필" class="mx-auto block h-auto max-h-[72vh] w-auto max-w-full" />
       </div>
       <p class="mt-3 text-center text-xs text-slate-400">바깥을 누르거나 ESC 키를 누르시면 닫힙니다.</p>
+    </div>
+  </div>
+
+  <!-- 섭외 문의 접수 결과 모달 -->
+  <div id="bookingResultModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="bookingResultTitle">
+    <div class="relative w-full max-w-md rounded-3xl border border-amber-300/35 bg-[#140e22] p-6 text-center shadow-2xl sm:p-7">
+      <div id="bookingResultIcon" class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-400/15 text-2xl text-amber-300">✓</div>
+      <h3 id="bookingResultTitle" class="mt-4 break-keep font-serif text-xl font-bold text-white">섭외 문의가 정상적으로 접수되었습니다</h3>
+      <p id="bookingResultMessage" class="mt-2 text-sm leading-relaxed text-slate-300">확인 후 빠르게 연락드리겠습니다.</p>
+
+      <div id="bookingResultSummaryWrap" class="mt-4 hidden rounded-xl border border-amber-300/30 bg-black/35 p-4 text-left">
+        <div class="mb-2 flex items-center justify-between">
+          <span class="text-xs font-semibold text-amber-300">섭외 요청서 요약</span>
+          <button id="copySummaryBtn" type="button" class="rounded-lg border border-white/20 px-3 py-1 text-xs text-white hover:bg-white/10">요약 복사</button>
+        </div>
+        <pre id="summaryText" class="max-h-48 overflow-y-auto whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-200"></pre>
+        <p id="summaryFeedback" class="mt-2 h-4 text-xs text-emerald-300"></p>
+      </div>
+
+      <div id="bookingResultFallback" class="mt-4 hidden space-y-2.5">
+        <a href="tel:01094103474" class="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-300 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-200">
+          010-9410-3474 전화 연결
+        </a>
+        <button id="copyPhoneModalBtn" type="button" class="w-full rounded-xl border border-white/20 bg-white/5 px-4 py-2.5 text-xs font-medium text-white transition hover:bg-white/10">
+          번호 복사
+        </button>
+        <p id="modalPhoneFeedback" class="h-4 text-xs text-emerald-300"></p>
+      </div>
+
+      <button id="bookingResultCloseBtn" type="button" class="mt-5 w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm font-semibold text-slate-100 transition hover:bg-white/10">
+        닫기
+      </button>
     </div>
   </div>
 
@@ -530,7 +573,7 @@
     const lightboxImg = document.getElementById('lightboxImg');
     const photoModalTitle = document.getElementById('photoModalTitle');
     const profilePhoto = {
-      src: 'profile.jpg',
+      src: 'profile.jpg?v=3',
       alt: '가수 유난이 스튜디오 프로필',
       title: '가수 유난이 스튜디오 프로필'
     };
@@ -652,17 +695,77 @@
       copyToClipboard('010-9410-3474', document.getElementById('copyFeedback'), '연락처 010-9410-3474가 복사되었습니다.');
     });
 
-    // 섭외 요청서 요약 생성
+    // 섭외 문의 폼 → FormSubmit AJAX 전송 (대표 이메일로 직통 접수, 주소는 화면에 표시하지 않음)
+    const BOOKING_TEL = '010-9410-3474';
     const bookingForm = document.getElementById('bookingForm');
-    const summaryBox = document.getElementById('summaryBox');
+    const bookingSubmitBtn = document.getElementById('bookingSubmitBtn');
+    const bookingSubmitLabel = document.getElementById('bookingSubmitLabel');
+    const bookingSubmitLabelDefault = bookingSubmitLabel.textContent;
+    const bookingResultModal = document.getElementById('bookingResultModal');
+    const bookingResultIcon = document.getElementById('bookingResultIcon');
+    const bookingResultTitle = document.getElementById('bookingResultTitle');
+    const bookingResultMessage = document.getElementById('bookingResultMessage');
+    const bookingResultSummaryWrap = document.getElementById('bookingResultSummaryWrap');
+    const bookingResultFallback = document.getElementById('bookingResultFallback');
     const summaryText = document.getElementById('summaryText');
+    const summaryFeedback = document.getElementById('summaryFeedback');
+    const modalPhoneFeedback = document.getElementById('modalPhoneFeedback');
 
-    bookingForm.addEventListener('submit', (e) => {
+    function formatEventDate(value) {
+      if (!value) return '미정';
+      const parts = value.split('-');
+      if (parts.length !== 3) return value;
+      const [y, m, d] = parts.map(Number);
+      const weekdays = ['일', '월', '화', '수', '목', '금', '토'];
+      return `${y}년 ${m}월 ${d}일 (${weekdays[new Date(y, m - 1, d).getDay()]})`;
+    }
+
+    function openBookingResultModal() {
+      bookingResultModal.classList.remove('hidden');
+      bookingResultModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBookingResultModal() {
+      bookingResultModal.classList.add('hidden');
+      bookingResultModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function showBookingSuccess(summary) {
+      bookingResultIcon.className = 'mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-400/15 text-2xl text-amber-300';
+      bookingResultIcon.textContent = '✓';
+      bookingResultTitle.textContent = '섭외 문의가 정상적으로 접수되었습니다';
+      bookingResultMessage.textContent = '확인 후 빠르게 연락드리겠습니다.';
+      summaryText.textContent = summary;
+      summaryFeedback.textContent = '';
+      bookingResultSummaryWrap.classList.remove('hidden');
+      bookingResultFallback.classList.add('hidden');
+      openBookingResultModal();
+    }
+
+    function showBookingFailure() {
+      bookingResultIcon.className = 'mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-rose-400/15 text-2xl text-rose-300';
+      bookingResultIcon.textContent = '!';
+      bookingResultTitle.textContent = '접수 중 문제가 발생했습니다';
+      bookingResultMessage.textContent = '잠시 후 다시 시도해 주시거나, 아래 대표번호로 전화 주세요.';
+      bookingResultSummaryWrap.classList.add('hidden');
+      bookingResultFallback.classList.remove('hidden');
+      modalPhoneFeedback.textContent = '';
+      openBookingResultModal();
+    }
+
+    bookingForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (bookingSubmitBtn.disabled) return;
+
       const type = document.getElementById('eventType').value;
-      const date = document.getElementById('eventDate').value;
+      const date = formatEventDate(document.getElementById('eventDate').value);
       const manager = document.getElementById('managerName').value.trim();
       const phone = document.getElementById('managerPhone').value.trim() || '미입력';
+      const org = document.getElementById('orgName').value.trim() || '미입력';
+      const location = document.getElementById('eventLocation').value.trim() || '미입력';
+      const budget = document.getElementById('eventBudget').value.trim() || '미정';
       const notes = document.getElementById('requestNotes').value.trim() || '별도 요청사항 없음';
 
       const summary = [
@@ -671,17 +774,72 @@
         `• 희망 일정: ${date}`,
         `• 담당자명: ${manager}`,
         `• 회신 연락처: ${phone}`,
+        `• 단체·기관명: ${org}`,
+        `• 지역·장소: ${location}`,
+        `• 예산: ${budget}`,
         `• 요청사항: ${notes}`,
-        '• 대표 문의: 010-9410-3474'
+        `• 대표 문의: ${BOOKING_TEL}`
       ].join('\n');
 
-      summaryText.textContent = summary;
-      summaryBox.classList.remove('hidden');
-      document.getElementById('summaryFeedback').textContent = '요청서 요약이 생성되었습니다. 복사 후 문자/카카오톡으로 전달해 주세요.';
+      bookingSubmitBtn.disabled = true;
+      bookingSubmitBtn.classList.add('cursor-not-allowed', 'opacity-70');
+      bookingSubmitLabel.textContent = '접수 중...';
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/pts5469@daum.net', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: `[유난이 섭외 문의] ${type} - ${manager}${org !== '미입력' ? ' (' + org + ')' : ''}`,
+            _template: 'table',
+            _captcha: 'false',
+            '행사 종류': type,
+            '희망 일정': date,
+            '담당자명': manager,
+            '회신 연락처': phone,
+            '단체·기관명': org,
+            '지역·장소': location,
+            '예산': budget,
+            '요청사항': notes
+          })
+        });
+        const data = await res.json().catch(() => ({}));
+
+        // FormSubmit은 거절도 HTTP 200 + {"success":"false"}로 응답하므로 문자열을 정확히 비교한다.
+        const delivered = String(data.success) === 'true';
+        const awaitingActivation = /activat/i.test(data.message || '');
+
+        if (delivered || awaitingActivation) {
+          showBookingSuccess(summary);
+          bookingForm.reset();
+        } else {
+          throw new Error('메일 전송 실패: ' + (data.message || res.status));
+        }
+      } catch (err) {
+        console.warn('섭외 문의 전송 오류:', err);
+        showBookingFailure();
+      } finally {
+        bookingSubmitBtn.disabled = false;
+        bookingSubmitBtn.classList.remove('cursor-not-allowed', 'opacity-70');
+        bookingSubmitLabel.textContent = bookingSubmitLabelDefault;
+      }
     });
 
     document.getElementById('copySummaryBtn').addEventListener('click', () => {
-      copyToClipboard(summaryText.textContent, document.getElementById('summaryFeedback'), '섭외 요청서 요약이 클립보드에 복사되었습니다.');
+      copyToClipboard(summaryText.textContent, summaryFeedback, '섭외 요청서 요약이 클립보드에 복사되었습니다.');
+    });
+    document.getElementById('copyPhoneModalBtn').addEventListener('click', () => {
+      copyToClipboard(BOOKING_TEL, modalPhoneFeedback, '연락처 010-9410-3474가 복사되었습니다.');
+    });
+    document.getElementById('bookingResultCloseBtn').addEventListener('click', closeBookingResultModal);
+    bookingResultModal.addEventListener('click', (e) => {
+      if (e.target === bookingResultModal) closeBookingResultModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !bookingResultModal.classList.contains('hidden')) closeBookingResultModal();
     });
   </script>
 </body>
