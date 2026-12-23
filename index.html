@@ -111,6 +111,7 @@
         <a href="#profile" class="transition hover:text-amber-300">프로필</a>
         <a href="#albums" class="transition hover:text-amber-300">싱글</a>
         <a href="#career" class="transition hover:text-amber-300">경력·방송</a>
+        <a href="#gallery" class="transition hover:text-amber-300">갤러리</a>
         <a href="#booking" class="rounded-full border border-amber-300/45 bg-amber-400/10 px-4 py-2 text-amber-200 transition hover:bg-amber-400/20">
           행사·섭외 문의
         </a>
@@ -130,6 +131,7 @@
         <a href="#profile" class="mobile-link rounded-lg px-3 py-2 text-slate-200 hover:bg-white/5">프로필</a>
         <a href="#albums" class="mobile-link rounded-lg px-3 py-2 text-slate-200 hover:bg-white/5">싱글</a>
         <a href="#career" class="mobile-link rounded-lg px-3 py-2 text-slate-200 hover:bg-white/5">경력·방송</a>
+        <a href="#gallery" class="mobile-link rounded-lg px-3 py-2 text-slate-200 hover:bg-white/5">갤러리</a>
         <a href="#booking" class="mobile-link rounded-lg bg-amber-400/15 px-3 py-2.5 font-semibold text-amber-200">행사·섭외 문의</a>
       </div>
     </div>
@@ -443,6 +445,98 @@
       </div>
     </section>
 
+    <!-- 포토 갤러리 섹션 -->
+    <section id="gallery" class="border-b border-white/10 py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <p class="text-xs font-semibold tracking-[0.2em] text-amber-300">PHOTO GALLERY</p>
+            <h2 class="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">포토 갤러리</h2>
+          </div>
+          <p class="max-w-md break-keep text-sm text-slate-300">
+            무대 위의 열정과 스튜디오의 우아함을 함께 담은 가수 유난이의 순간들입니다. 사진을 클릭하시면 크게 보실 수 있습니다.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2">
+          <!-- 라이브 무대 열창 (와이드) -->
+          <figure class="group relative overflow-hidden rounded-3xl border border-amber-300/30 bg-[#120d1d] shadow-[0_0_44px_rgba(212,175,55,0.10)] md:col-span-2">
+            <button type="button" data-photo="stage" class="block w-full cursor-zoom-in text-left" aria-label="라이브 무대 열창 사진 크게 보기">
+              <div class="relative aspect-[3/2] w-full overflow-hidden bg-black">
+                <img
+                  src="gallery_stage.jpg?v=7"
+                  width="1400"
+                  height="933"
+                  alt="가수 유난이가 라이브 무대에서 마이크를 잡고 열창하는 모습"
+                  loading="lazy"
+                  decoding="async"
+                  class="block h-full w-full object-cover object-center transition duration-700 ease-out group-hover:scale-[1.03]"
+                />
+              </div>
+            </button>
+            <figcaption class="flex items-center justify-between gap-3 border-t border-amber-300/20 bg-white/[0.02] px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                <span class="text-[11px] font-semibold tracking-[0.22em] text-amber-300">LIVE STAGE</span>
+                <span class="text-amber-300/40" aria-hidden="true">·</span>
+                <span class="font-serif text-sm font-semibold text-white sm:text-base">라이브 무대 열창</span>
+              </div>
+              <span class="hidden shrink-0 text-[11px] text-slate-400 sm:inline">클릭하여 확대</span>
+            </figcaption>
+          </figure>
+
+          <!-- 스튜디오 포트레이트 (핑크) -->
+          <figure class="group relative overflow-hidden rounded-3xl border border-amber-300/30 bg-[#120d1d] shadow-[0_0_44px_rgba(232,164,184,0.10)]">
+            <button type="button" data-photo="pink" class="block w-full cursor-zoom-in text-left" aria-label="스튜디오 포트레이트 사진 크게 보기">
+              <div class="relative aspect-square w-full overflow-hidden bg-[#1a1328]">
+                <img
+                  src="gallery_pink.jpg?v=7"
+                  width="1200"
+                  height="1200"
+                  alt="핑크 드레스를 입고 미소 짓는 가수 유난이 스튜디오 포트레이트"
+                  loading="lazy"
+                  decoding="async"
+                  class="block h-full w-full object-cover object-top transition duration-700 ease-out group-hover:scale-[1.03]"
+                />
+              </div>
+            </button>
+            <figcaption class="flex items-center justify-between gap-3 border-t border-amber-300/20 bg-white/[0.02] px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                <span class="text-[11px] font-semibold tracking-[0.22em] text-rose-200">STUDIO PORTRAIT</span>
+                <span class="text-amber-300/40" aria-hidden="true">·</span>
+                <span class="font-serif text-sm font-semibold text-white sm:text-base">스튜디오 포트레이트</span>
+              </div>
+              <span class="hidden shrink-0 text-[11px] text-slate-400 sm:inline">클릭하여 확대</span>
+            </figcaption>
+          </figure>
+
+          <!-- 무대 의상 화이트 레이스 -->
+          <figure class="group relative overflow-hidden rounded-3xl border border-amber-300/30 bg-white shadow-[0_0_44px_rgba(212,175,55,0.10)]">
+            <button type="button" data-photo="white" class="block w-full cursor-zoom-in text-left" aria-label="화이트 레이스 무대 의상 사진 크게 보기">
+              <div class="relative aspect-square w-full overflow-hidden bg-white">
+                <img
+                  src="gallery_white.jpg?v=7"
+                  width="800"
+                  height="1200"
+                  alt="화이트 레이스 무대 의상을 입고 포즈를 취한 가수 유난이"
+                  loading="lazy"
+                  decoding="async"
+                  class="block h-full w-full object-contain object-center transition duration-700 ease-out group-hover:scale-[1.03]"
+                />
+              </div>
+            </button>
+            <figcaption class="flex items-center justify-between gap-3 border-t border-amber-300/20 bg-[#120d1d] px-5 py-4 sm:px-6">
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+                <span class="text-[11px] font-semibold tracking-[0.22em] text-amber-300">STAGE LOOK</span>
+                <span class="text-amber-300/40" aria-hidden="true">·</span>
+                <span class="font-serif text-sm font-semibold text-white sm:text-base">화이트 레이스 무대 의상</span>
+              </div>
+              <span class="hidden shrink-0 text-[11px] text-slate-400 sm:inline">클릭하여 확대</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- 방송 및 행사 섭외 문의 섹션 -->
     <section id="booking" class="py-16 sm:py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
@@ -548,9 +642,9 @@
     </div>
   </footer>
 
-  <!-- 프로필 사진 확대 보기 모달 -->
+  <!-- 사진 확대 보기 모달 (스튜디오 프로필 · 포토 갤러리) -->
   <div id="photoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="photoModalTitle">
-    <div class="relative flex max-h-[94vh] w-full max-w-md flex-col rounded-3xl border border-amber-300/35 bg-[#140e22] p-4 shadow-2xl sm:max-w-lg sm:p-5">
+    <div class="relative flex max-h-[94vh] w-full max-w-md flex-col rounded-3xl border border-amber-300/35 bg-[#140e22] p-4 shadow-2xl sm:max-w-3xl sm:p-5">
       <div class="mb-3 flex items-center justify-between gap-3">
         <h3 id="photoModalTitle" class="font-serif text-base font-bold text-amber-200 sm:text-lg">가수 유난이 스튜디오 프로필</h3>
         <button id="closePhotoBtn" type="button" aria-label="사진 닫기" class="shrink-0 rounded-lg border border-white/15 px-3 py-1 text-xs text-slate-200 transition hover:bg-white/10">닫기</button>
@@ -605,20 +699,38 @@
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
 
-    // 사진 확대 보기 모달 (스튜디오 프로필)
+    // 사진 확대 보기 모달 (스튜디오 프로필 · 포토 갤러리)
     const photoModal = document.getElementById('photoModal');
     const lightboxImg = document.getElementById('lightboxImg');
     const photoModalTitle = document.getElementById('photoModalTitle');
-    const profilePhoto = {
-      src: 'profile.jpg?v=3',
-      alt: '가수 유난이 스튜디오 프로필',
-      title: '가수 유난이 스튜디오 프로필'
+    const photoData = {
+      profile: {
+        src: 'profile.jpg?v=3',
+        alt: '가수 유난이 스튜디오 프로필',
+        title: '가수 유난이 스튜디오 프로필'
+      },
+      stage: {
+        src: 'gallery_stage.jpg?v=7',
+        alt: '가수 유난이가 라이브 무대에서 마이크를 잡고 열창하는 모습',
+        title: 'LIVE STAGE · 라이브 무대 열창'
+      },
+      pink: {
+        src: 'gallery_pink.jpg?v=7',
+        alt: '핑크 드레스를 입고 미소 짓는 가수 유난이 스튜디오 포트레이트',
+        title: 'STUDIO PORTRAIT · 스튜디오 포트레이트'
+      },
+      white: {
+        src: 'gallery_white.jpg?v=7',
+        alt: '화이트 레이스 무대 의상을 입고 포즈를 취한 가수 유난이',
+        title: 'STAGE LOOK · 화이트 레이스 무대 의상'
+      }
     };
 
-    function openLightbox() {
-      lightboxImg.src = profilePhoto.src;
-      lightboxImg.alt = profilePhoto.alt;
-      photoModalTitle.textContent = profilePhoto.title;
+    function openLightbox(key) {
+      const photo = photoData[key] || photoData.profile;
+      lightboxImg.src = photo.src;
+      lightboxImg.alt = photo.alt;
+      photoModalTitle.textContent = photo.title;
       photoModal.classList.remove('hidden');
       photoModal.classList.add('flex');
       document.body.style.overflow = 'hidden';
@@ -630,7 +742,10 @@
       document.body.style.overflow = '';
     }
 
-    document.getElementById('profileImg').addEventListener('click', openLightbox);
+    document.getElementById('profileImg').addEventListener('click', () => openLightbox('profile'));
+    document.querySelectorAll('#gallery [data-photo]').forEach((el) => {
+      el.addEventListener('click', () => openLightbox(el.dataset.photo));
+    });
     document.getElementById('closePhotoBtn').addEventListener('click', closeLightbox);
     photoModal.addEventListener('click', (e) => {
       if (e.target === photoModal) closeLightbox();
